@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 966 86" width="966" height="86" role="img" aria-label="Shimla FM — Radiohead • stereo">
+  <style>
+    text { font-family: 'Courier New','Liberation Mono',monospace; font-weight:bold }
+    .station { font-family: Arial,'Liberation Sans',sans-serif; font-weight:900; font-style:italic }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal path { transform-origin: 0 63px; animation: level 1s ease-in-out infinite }
+      @keyframes level { 0%,100% {transform:scaleY(.62)} 19% {transform:scaleY(1)} 38% {transform:scaleY(.5)} 52% {transform:scaleY(.86)} 84% {transform:scaleY(.32)} }
+    }
+  </style>
+  <rect width="966" height="86" rx="8" fill="#170f21"/>
+  <rect x=".8" y=".8" width="964.4" height="84.4" rx="7" fill="none" stroke="#503647" stroke-width="1.6"/>
+  <text x="22" y="40" class="station" font-size="27" fill="#ffedd1" letter-spacing="-1">SHIMLA<tspan x="131" fill="#ff783c">FM</tspan></text>
+  <circle cx="29" cy="59" r="5" fill="#ff603d"/>
+  <text x="43" y="64" font-size="14.5" fill="#ffa35f" letter-spacing="2.8">STEREO</text>
+  <g fill="#39283a" stroke="#503647"><rect x="181" y="12" width="454" height="62" rx="4" fill="#0d0914"/></g>
+  <path d="M208 47v-17 M213 47v-6 M218 47v-6 M223 47v-6 M228 47v-11 M233 47v-6 M238 47v-6 M243 47v-6 M248 47v-17 M253 47v-6 M258 47v-6 M263 47v-6 M268 47v-11 M273 47v-6 M278 47v-6 M283 47v-6 M288 47v-17 M293 47v-6 M298 47v-6 M303 47v-6 M308 47v-11 M313 47v-6 M318 47v-6 M323 47v-6 M328 47v-17 M333 47v-6 M338 47v-6 M343 47v-6 M348 47v-11 M353 47v-6 M358 47v-6 M363 47v-6 M368 47v-17 M373 47v-6 M378 47v-6 M383 47v-6 M388 47v-11 M393 47v-6 M398 47v-6 M403 47v-6 M408 47v-17 M413 47v-6 M418 47v-6 M423 47v-6 M428 47v-11 M433 47v-6 M438 47v-6 M443 47v-6 M448 47v-17 M453 47v-6 M458 47v-6 M463 47v-6 M468 47v-11 M473 47v-6 M478 47v-6 M483 47v-6 M488 47v-17 M493 47v-6 M498 47v-6 M503 47v-6 M508 47v-11 M513 47v-6 M518 47v-6 M523 47v-6 M528 47v-17 M533 47v-6 M538 47v-6 M543 47v-6 M548 47v-11 M553 47v-6 M558 47v-6 M563 47v-6 M568 47v-17 M573 47v-6 M578 47v-6 M583 47v-6 M588 47v-11 M593 47v-6 M598 47v-6 M603 47v-6 M608 47v-17" stroke="#f6bc80" stroke-width="1.8"/>
+  <g fill="#ffd6ad" text-anchor="middle" font-size="14">
+    <text x="208" y="66">88</text>
+    <text x="248" y="66">90</text>
+    <text x="288" y="66">92</text>
+    <text x="328" y="66">94</text>
+    <text x="368" y="66">96</text>
+    <text x="408" y="66">98</text>
+    <text x="448" y="66">100</text>
+    <text x="488" y="66">102</text>
+    <text x="528" y="66">104</text>
+    <text x="568" y="66">106</text>
+    <text x="608" y="66">108</text>
+  </g>
+  <path d="M194 22H622" stroke="#744638"/>
+  <path d="M377 18H387L382 27Z" fill="#ff6a36"/>
+  <path d="M382 22V69" stroke="#ff6a36" stroke-width="3"/>
+  <g class="signal" stroke="#ff8548" stroke-width="4">
+    <path d="M657 63v-8" style="animation-delay:-0ms;animation-duration:660ms"/>
+    <path d="M663 63v-16" style="animation-delay:-183ms;animation-duration:823ms"/>
+    <path d="M669 63v-24" style="animation-delay:-366ms;animation-duration:986ms"/>
+    <path d="M675 63v-20" style="animation-delay:-549ms;animation-duration:1149ms"/>
+    <path d="M681 63v-16" style="animation-delay:-732ms;animation-duration:1312ms"/>
+    <path d="M687 63v-28" style="animation-delay:-915ms;animation-duration:660ms"/>
+    <path d="M693 63v-32" style="animation-delay:-38ms;animation-duration:823ms"/>
+    <path d="M699 63v-24" style="animation-delay:-221ms;animation-duration:986ms"/>
+    <path d="M705 63v-12" style="animation-delay:-404ms;animation-duration:1149ms"/>
+    <path d="M711 63v-8" style="animation-delay:-587ms;animation-duration:1312ms"/>
+    <path d="M717 63v-20" style="animation-delay:-770ms;animation-duration:660ms"/>
+    <path d="M723 63v-28" style="animation-delay:-953ms;animation-duration:823ms"/>
+    <path d="M729 63v-16" style="animation-delay:-76ms;animation-duration:986ms"/>
+    <path d="M735 63v-24" style="animation-delay:-259ms;animation-duration:1149ms"/>
+    <path d="M741 63v-36" style="animation-delay:-442ms;animation-duration:1312ms"/>
+    <path d="M747 63v-28" style="animation-delay:-625ms;animation-duration:660ms"/>
+    <path d="M753 63v-16" style="animation-delay:-808ms;animation-duration:823ms"/>
+    <path d="M759 63v-24" style="animation-delay:-991ms;animation-duration:986ms"/>
+    <path d="M765 63v-12" style="animation-delay:-114ms;animation-duration:1149ms"/>
+    <path d="M771 63v-20" style="animation-delay:-297ms;animation-duration:1312ms"/>
+    <path d="M777 63v-8" style="animation-delay:-480ms;animation-duration:660ms"/>
+  </g>
+  <text x="804" y="36" font-size="14" letter-spacing="1.9" fill="#ffa764">ARTIST / 01</text>
+  <text x="802" y="63" font-size="25" letter-spacing="1.1" fill="#fff1d8">RADIOHEAD</text>
+</svg>
